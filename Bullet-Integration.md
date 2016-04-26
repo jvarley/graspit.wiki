@@ -7,6 +7,13 @@ cd bullet3
 git checkout 2.83.7
 mkdir build
 cd build
+```
+```
+ccmake ..
+```
+Set BUILD_SHARED_LIBS to ON
+
+```
 cmake ..
 make -j5
 sudo make install
