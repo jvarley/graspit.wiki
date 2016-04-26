@@ -22,6 +22,7 @@ set the bash env variable:
 ```
 export BULLET_PHYSICS_SOURCE_DIR=~/bullet3/
 ```
+This environment variable tells GraspIt! where the bullet headers are at.
 
 In graspit.pro change the line
 ```
@@ -31,6 +32,7 @@ to
 ```
 CONFIG += bullet_dynamics
 ```
+GraspIt!'s default dynamics engine does not require outside dependencies but is much slower, and less stable.
 
 4) Build GraspIt!
 ```
