@@ -1,4 +1,4 @@
-In order to use Bullet with GraspIt! please run the following:
+In order to use Bullet 2.83.7 with GraspIt! please run the following:
 
 1) Install bullet
 ```
