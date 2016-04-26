@@ -4,6 +4,7 @@ In order to use Bullet with GraspIt! please run the following:
 ```
 git clone git@github.com:bulletphysics/bullet3.git
 cd bullet3 
+git checkout 2.83.7
 mkdir build
 cd build
 cmake ..
