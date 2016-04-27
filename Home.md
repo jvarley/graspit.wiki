@@ -1,4 +1,4 @@
-This is NOT the official GraspIt! wiki.  Please refer to the repo from with this one was forked.
+This is NOT the official GraspIt! wiki.  Please refer to https://github.com/graspit-simulator/graspit.
 
 The official documentation for GraspIt! can be found here:
 
