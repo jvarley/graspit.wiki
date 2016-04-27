@@ -1,1 +1,1 @@
-a
+In order to use GraspIt! with ROS.  Refer to the https://github.com/graspit-simulator/graspit-ros package.  GraspIt! is a git submodule for the graspit-ros ros package.  
