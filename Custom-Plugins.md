@@ -4,7 +4,7 @@ https://github.com/graspit-simulator/graspit/tree/master/plugins
 In order to start GraspIt! with a plugin:
 ```
 export GRASPIT_PLUGIN_DIR=[Path to compiled plugins]
-graspit -p myplugin
+graspit -p libmyplugin
 ```
 
 For example
