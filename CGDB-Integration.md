@@ -1,0 +1,29 @@
+We are hosting a version of the CGDB at Columbia, feel free to connect to it in order to browse the database.  Unfortunately mainline GraspIt! does not currently work with the version of cgdb we are running.  In order for it to run, please do the following.
+
+Download:
+```
+git clone git@github.com:jaredweiss/graspit.git
+cd graspit
+git checkout cgdb_fix
+```
+
+go into graspit.pro and uncomment the cgdb line.
+
+Build:
+```
+qmake-qt4 graspit.pro
+make -j5
+
+export GRASPIT=$PWD
+export CGDB_MODEL_ROOT = Wherever you downloaded psb.
+
+cd $GRASPIT
+```
+
+RUN:
+```
+./bin/graspit -r Barrett
+```
+This will startup graspit with a barrett hand in it.
+
+Now on the top menu go to Database -> Connect and Browse
