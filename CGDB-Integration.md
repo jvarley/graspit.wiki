@@ -6,7 +6,7 @@ git clone git@github.com:jaredweiss/graspit.git
 cd graspit
 git checkout cgdb_fix
 ```
-Also download psb instructions are here:
+Also download psb following the instructions here:
 
 http://www.cs.columbia.edu/~cmatei/graspit/html-manual/graspit-manual_16.html#id3
 
