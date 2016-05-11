@@ -8,7 +8,7 @@ git checkout cgdb_fix
 ```
 Also download psb instructions are here:
 
-http://www.cs.columbia.edu/~cmatei/graspit/html-manual/graspit-manual_16.html
+http://www.cs.columbia.edu/~cmatei/graspit/html-manual/graspit-manual_16.html#id3
 
 
 **Build:**
