@@ -25,7 +25,7 @@ export CGDB_MODEL_ROOT = Wherever you downloaded psb.
 cd $GRASPIT
 ```
 
-**RUN:**
+**Run:**
 ```
 ./bin/graspit -r Barrett
 ```
