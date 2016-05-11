@@ -32,7 +32,11 @@ cd $GRASPIT
 This will startup GraspIt! with a Barrett hand in it.
 
 Now do the following:
+
 1) on the top menu go to Database -> Connect and Browse 
+
 2) click connect
+
 3) load model
+
 4) load grasps
