@@ -10,9 +10,11 @@ Also download psb instructions are here:
 
 http://www.cs.columbia.edu/~cmatei/graspit/html-manual/graspit-manual_16.html
 
-go into graspit.pro and uncomment the cgdb line.
 
 Build:
+
+go into graspit.pro and uncomment the cgdb line.
+
 ```
 qmake-qt4 graspit.pro
 make -j5
