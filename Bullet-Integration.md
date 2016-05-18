@@ -26,25 +26,16 @@ cd graspit
 ```
 
 3) Configure GraspIt!
-set the bash env variable:
 ```
-export BULLET_PHYSICS_SOURCE_DIR=~/bullet3/
+cd graspit/build
+ccmake ..
 ```
-This environment variable tells GraspIt! where the bullet headers are at.
-
-In graspit.pro change the line
-```
-CONFIG += graspit_dynamics
-```
-to 
-```
-CONFIG += bullet_dynamics
-```
-GraspIt!'s default dynamics engine does not require outside dependencies but is much slower, and less stable.
+set DYNAMICS_ENGINE to be BULLET_DYNAMICS
 
 4) Build GraspIt!
 ```
-qmake graspit.pro or qmake-qt4 graspit.pro
+cd graspit/build
+cmake ..
 make -j5
 ```
 
