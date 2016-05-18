@@ -14,6 +14,7 @@ sudo make install
 '''
 
 2) Install GraspIt!
+
 '''
 git clone git@github.com:graspit-simulator/graspit.git
 cd graspit
@@ -30,6 +31,7 @@ make -j5
 '''
 
 3) Run the tests
+
 '''
 cd graspit
 export GRASPIT=$PWD
